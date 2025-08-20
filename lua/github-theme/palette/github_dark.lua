@@ -169,9 +169,9 @@ local function generate_spec(pal)
 
   spec.diag = {
     error = pal.danger.fg,
-    warn  = pal.attention.fg,
+    warn  = pal.severe.fg,
     info  = pal.accent.fg,
-    hint  = pal.fg.muted,
+    hint  = pal.attention.fg,
   }
 
   spec.diag_bg = {
