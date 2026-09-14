@@ -203,6 +203,13 @@ If set to `true`, it defines the terminal colors for the built-in `terminal` (vi
 
 If set to `true`, it sets the background of non-current windows to be darker. Refer to `:h hl-NormalNC` for more information.
 
+#### options.cursor {bool}
+
+If set to `true`, it sets `guicursor` so that the cursor uses the colors of the theme's `Cursor`/`lCursor` highlight groups.
+By default, Neovim renders the cursor with the host-terminal default colors and ignores the `Cursor` highlight group, which can
+make the cursor hard to see on light themes. With this option enabled, e.g. on `github_light` the cursor becomes the theme's
+foreground color (`#1F2328`) with a light glyph. The default value is `false`.
+
 #### options.module_default {bool}
 
 Specifies the default value of a module that has not been overridden in the modules table.

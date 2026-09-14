@@ -263,6 +263,7 @@ require('github-theme').setup({
     transparent = false,       -- Disable setting bg (make neovim's background transparent)
     terminal_colors = true,    -- Set terminal colors (vim.g.terminal_color_*) used in `:terminal`
     dim_inactive = false,      -- Non focused panes set to alternative background
+    cursor = false,            -- Set guicursor to use the theme's Cursor highlight groups
     module_default = true,     -- Default enable value for modules
     styles = {                 -- Style to be applied to different syntax groups
       comments = 'NONE',       -- Value is any valid attr-list value `:help attr-list`

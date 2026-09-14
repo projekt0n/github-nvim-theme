@@ -22,6 +22,7 @@ local M = { theme = 'github_dark', has_options = false }
 ---@field transparent? boolean
 ---@field terminal_colors? boolean
 ---@field dim_inactive? boolean
+---@field cursor? boolean
 ---@field module_default? boolean
 ---@field styles? GhTheme.Config.Options.Styles
 ---@field inverse? GhTheme.Config.Options.Inverse
@@ -36,6 +37,12 @@ local defaults = {
   terminal_colors = true,
   dim_inactive = false,
   module_default = true,
+
+  ---If set to `true`, `guicursor` is set so that the cursor uses the colors of
+  ---the theme's `Cursor`/`lCursor` highlight groups, instead of the
+  ---host-terminal default cursor colors.
+  ---@field cursor? boolean
+  cursor = false,
 
   ---A table of syntax items/groups and their corresponding styles.
   ---@class (exact) GhTheme.Config.Options.Styles

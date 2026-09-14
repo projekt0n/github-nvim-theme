@@ -94,6 +94,12 @@ function M.load(opts)
 
   ---@diagnostic disable-next-line: need-check-nil
   compiled_theme()
+
+  if config.options.cursor then
+    vim.opt.guicursor =
+      'n-v-c-sm:block-Cursor/lCursor,i-ci-ve:ver25-Cursor,r-cr-o:hor20-Cursor,t:block-blinkon500-blinkoff500-TermCursor'
+  end
+
   require('github-theme.autocmds').set_autocmds()
 end
 
